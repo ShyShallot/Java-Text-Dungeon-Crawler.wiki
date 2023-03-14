@@ -1,4 +1,5 @@
 # Welcome to the Wiki for my Java Text Game!
+This wiki just links to the markdown files that are in the repository, I used [obsidian](https://obsidian.md/) for these, so if you want to view the canvas files you will need that.
 
 ## Table of Contents:
 
